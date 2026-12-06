@@ -1,0 +1,13 @@
+# Material personal (audios, video casero y fotogramas): no se publica
+fuentes/*
+!fuentes/especificaciones.md
+# Pesados o regenerables
+models/
+pagina/.cache/
+**/node_modules/
+video/.hyperframes/
+video/*.mp4
+video/renders/
+.DS_Store
+video/.waveform-cache/
+video/.thumbnails/
